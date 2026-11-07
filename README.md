@@ -9,7 +9,7 @@
 
 ### 👋 About Me
 
-你好，我是 **wenmou**。关注 **Go 后端、Rust 开发、Agent Runtime 与云原生平台**。
+你好，我是 **温眸（Mira）**。关注 **Go 后端、Rust 开发、Agent Runtime 与云原生平台**。
 
 我喜欢把服务研发和基础设施实践连起来：从沙箱生命周期、并发执行与故障恢复，到 Kubernetes、GitOps 交付和可观测性。
 
@@ -21,70 +21,13 @@
 ![Rust](assets/badges/rust.svg)
 ![Python](assets/badges/python.svg)
 ![Bash](assets/badges/bash.svg)
-![TypeScript](assets/badges/typescript.svg)
 
 **OS**
 
 ![Debian](assets/badges/debian.svg)
 ![Arch Linux](assets/badges/arch-linux.svg)
-![Ubuntu](assets/badges/ubuntu.svg)
-
-**Backend & API**
-
-![Gin](assets/badges/gin.svg)
-![OpenAPI](assets/badges/openapi.svg)
 
 **Cloud Native & Networking**
 
 ![Kubernetes](assets/badges/kubernetes.svg)
 ![Docker](assets/badges/docker.svg)
-![containerd](assets/badges/containerd.svg)
-![Cilium](assets/badges/cilium.svg)
-![Helm](assets/badges/helm.svg)
-
-**Sandbox**
-
-![OpenSandbox](assets/badges/opensandbox.svg)
-![gVisor](assets/badges/gvisor.svg)
-
-**Automation & GitOps**
-
-![Ansible](assets/badges/ansible.svg)
-![Kubespray](assets/badges/kubespray.svg)
-![Kustomize](assets/badges/kustomize.svg)
-![Concourse](assets/badges/concourse.svg)
-![Harbor](assets/badges/harbor.svg)
-![Argo CD](assets/badges/argo-cd.svg)
-
-**Data & Storage**
-
-![PostgreSQL](assets/badges/postgresql.svg)
-![Redis](assets/badges/redis.svg)
-![CloudNativePG](assets/badges/cloudnativepg.svg)
-![Longhorn](assets/badges/longhorn.svg)
-![RustFS](assets/badges/rustfs.svg)
-
-**Observability**
-
-![OpenTelemetry](assets/badges/opentelemetry.svg)
-![Prometheus](assets/badges/prometheus.svg)
-![Grafana](assets/badges/grafana.svg)
-![Loki](assets/badges/loki.svg)
-![Tempo](assets/badges/tempo.svg)
-![Alloy](assets/badges/alloy.svg)
-![Alertmanager](assets/badges/alertmanager.svg)
-
-**Web**
-
-![Next.js](assets/badges/next-js.svg)
-![React](assets/badges/react.svg)
-![TanStack Query](assets/badges/tanstack-query.svg)
-![Tailwind CSS](assets/badges/tailwind-css.svg)
-
-**Testing & Performance**
-
-![k6](assets/badges/k6.svg)
-![Playwright](assets/badges/playwright.svg)
-![Vitest](assets/badges/vitest.svg)
-![pytest](assets/badges/pytest.svg)
-
