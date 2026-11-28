@@ -3,7 +3,7 @@
 
   <p><strong>Building reliable services, from runtime to infrastructure.</strong></p>
 
-  <a href="https://wenmou.site/"><img src="assets/badges/blog-wenmou-site.svg" alt="Blog: wenmou.site" /></a>
+  <a href="https://wenmou.top/"><img src="assets/badges/blog-wenmou-site.svg" alt="Blog: wenmou.site" /></a>
   <a href="mailto:wenmou.me@gmail.com"><img src="assets/badges/email-let-s-talk.svg" alt="Email: wenmou.me@gmail.com" /></a>
 </div>
 
