@@ -9,7 +9,7 @@
 
 ### 👋 About Me
 
-你好，我是 **温眸（Mira）**。关注 **Go 后端、Rust 开发、Agent Runtime 与云原生平台**。
+你好，我是 **温眸**。关注 **Go 后端、Rust 开发、Agent Runtime 与云原生平台**。
 
 我喜欢把服务研发和基础设施实践连起来：从沙箱生命周期、并发执行与故障恢复，到 Kubernetes、GitOps 交付和可观测性。
 
